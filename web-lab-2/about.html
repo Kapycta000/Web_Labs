@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Контур — архитектурное бюро. Архитектура, интерьеры и городская среда.">
+  <title>О бюро · Контур</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="header header_overlay">
+    <div class="header__inner container">
+      <a class="brand" href="index.html" aria-label="Контур — главная"><img src="assets/logo.webp" alt="" width="45" height="45"></a>
+      <button class="button button_burger burger" type="button" aria-label="Открыть меню" aria-controls="main-nav" aria-expanded="false" hidden>
+        <span class="burger__line"></span><span class="burger__line"></span><span class="burger__line"></span>
+      </button>
+      <nav class="nav" id="main-nav" aria-label="Главная навигация">
+        <ul class="nav__list">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="projects.html">Проекты</a></li>
+          <li><a href="about.html" aria-current="page">О бюро</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <img src="assets/showcase.webp" alt="Изогнутый бетонный объём и светлый геометрический фасад" fetchpriority="high" decoding="async">
+      <div class="hero__content container"><h1 id="hero-title">О бюро</h1></div>
+    </section>
+    <section class="section container split split_editorial" aria-labelledby="studio-title">
+      <h2 id="studio-title">Контур работает со зданиями и пространствами разного масштаба.</h2>
+      <figure class="figure figure_detail"><img src="assets/showcase-detail-1.webp" alt="Светлая лестница в высоком проёме" loading="lazy" decoding="async"></figure>
+    </section>
+    <section class="section container split split_editorial" aria-labelledby="approach-title">
+      <figure class="figure figure_detail"><img src="assets/showcase-detail-2.webp" alt="Наклонный геометрический фасад" loading="lazy" decoding="async"></figure>
+      <div class="prose">
+        <h2 id="approach-title">Наш подход</h2>
+        <p>Изучаем участок, маршруты и сценарии, прежде чем выбирать форму. На ранней стадии обсуждаем с заказчиком, какие решения повлияют на сроки и бюджет.</p>
+        <ul>
+          <li>Проектируем здания и адаптируем существующие постройки.</li>
+          <li>Разрабатываем жилые и общественные интерьеры.</li>
+          <li>Создаём концепции улиц, дворов и общественных пространств.</li>
+        </ul>
+      </div>
+    </section>
+    <section class="section container split split_editorial" aria-labelledby="process-title">
+      <div class="prose">
+        <h2 id="process-title">Как строится работа</h2>
+        <ol>
+          <li><strong>Знакомимся с задачей.</strong> Собираем исходные данные и уточняем требования.</li>
+          <li><strong>Готовим концепцию.</strong> Обсуждаем варианты и выбираем направление.</li>
+          <li><strong>Детализируем проект.</strong> Уточняем материалы, планировку и состав документации.</li>
+        </ol>
+      </div>
+      <figure class="figure figure_detail"><img src="assets/showcase-detail-3.webp" alt="Простые объёмы светлых стен под открытым небом" loading="lazy" decoding="async"></figure>
+    </section>
+    <section class="section container" aria-label="Интерьер общественного здания">
+      <figure class="figure figure_wide"><img src="assets/showcase-wide.webp" alt="Длинная галерея с остеклением и белыми конструкциями" loading="lazy" decoding="async"></figure>
+    </section>
+    <section class="section container showcase-pair" aria-label="Городские и общественные пространства">
+      <figure class="figure "><img src="assets/showcase-pair-1.webp" alt="Пешеходный проход под металлическим навесом" loading="lazy" decoding="async"></figure>
+      <figure class="figure "><img src="assets/showcase-pair-2.webp" alt="Атриум с открытыми балками и панорамными окнами" loading="lazy" decoding="async"></figure>
+    </section>
+    <section class="section container split" aria-labelledby="estimate-title">
+      <div class="prose">
+        <h2 id="estimate-title">Сроки и стоимость</h2>
+        <div class="table-wrap" role="region" aria-labelledby="estimate-title" tabindex="0">
+          <table class="price-table">
+            <caption>Ориентиры для эскизной стадии</caption>
+            <thead><tr><th scope="col">Направление</th><th scope="col">Срок</th><th scope="col">От</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Архитектура</th><td>6 недель</td><td>180 000 ₽</td></tr>
+              <tr><th scope="row">Интерьеры</th><td>4 недели</td><td>95 000 ₽</td></tr>
+              <tr><th scope="row">Городская среда</th><td>8 недель</td><td>240 000 ₽</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="prose"><h2>Обсудим вашу задачу</h2><p>Состав работ зависит от площади, исходных данных и нужного комплекта документации.</p><a class="button " href="contacts.html#feedback">Написать бюро<span aria-hidden="true">↗</span></a></div>
+    </section>
+    <section class="section container" aria-labelledby="related-title">
+      <div class="related"><div><h2 id="related-title">Другие проекты</h2><p>Интерьеры, здания и общественные пространства.</p><a class="button " href="projects.html">Все проекты<span aria-hidden="true">↗</span></a></div>
+      <figure class="figure ">
+      <img src="assets/showcase-more-1.webp" alt="Тёплый деревянный интерьер с рядами балок" loading="lazy" decoding="async">
+      <figcaption class="figure__caption"><span>Читальный зал</span><span class="figure__line" aria-hidden="true"></span><span>01/03</span></figcaption>
+    </figure>
+      <figure class="figure ">
+      <img src="assets/showcase-more-2.webp" alt="Светлый свод из повторяющихся кирпичных элементов" loading="lazy" decoding="async">
+      <figcaption class="figure__caption"><span>Галерея</span><span class="figure__line" aria-hidden="true"></span><span>02/03</span></figcaption>
+    </figure></div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container">
+      <section class="panel" id="feedback" aria-labelledby="feedback-title">
+        <h2 id="feedback-title">Свяжитесь с нами</h2>
+        <form class="form" action="contacts.html#feedback" method="post" data-demo="feedback">
+          <p class="form__hint">Учебная форма. Данные остаются в браузере. Поля со звёздочкой обязательны.</p>
+          <div class="form__field">
+            <label for="feedback-name">Имя <span class="form__required" aria-hidden="true">*</span></label>
+            <input id="feedback-name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="form__field">
+            <label for="feedback-email">Электронная почта <span class="form__required" aria-hidden="true">*</span></label>
+            <input id="feedback-email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="form__field">
+            <label for="feedback-subject">Тема <span class="form__required" aria-hidden="true">*</span></label>
+            <select id="feedback-subject" name="subject" required>
+              <option value="">Выберите тему</option>
+              <option value="architecture">Архитектура</option>
+              <option value="interior">Интерьеры</option>
+              <option value="urban">Городская среда</option>
+              <option value="other">Другое</option>
+            </select>
+          </div>
+          <div class="form__field"><label for="feedback-message">Сообщение <span class="form__required" aria-hidden="true">*</span></label><textarea id="feedback-message" name="message" rows="5" required></textarea></div>
+          <div class="form__check"><input type="checkbox" id="feedback-privacy" name="privacy" required><label for="feedback-privacy">Даю <a href="contacts.html#privacy">согласие на обработку данных</a> <span class="form__required" aria-hidden="true">*</span></label></div>
+          <div class="form__actions">
+            <button type="submit" formmethod="dialog" class="button"><span class="button__spinner" aria-hidden="true"></span><span data-button-text>Проверить заявку</span></button>
+            <p class="form__status" role="status" aria-atomic="true"></p>
+          </div>
+        </form>
+      </section>
+      <div class="footer__meta">
+        <a href="index.html">Архитектурное бюро «Контур»</a>
+        <a href="contacts.html">Контакты</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Контур — архитектурное бюро. Архитектура, интерьеры и городская среда.">
+  <title>Проекты · Контур</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="header">
+    <div class="header__inner container">
+      <a class="brand" href="index.html" aria-label="Контур — главная"><img src="assets/logo.webp" alt="" width="45" height="45"></a>
+      <button class="button button_burger burger" type="button" aria-label="Открыть меню" aria-controls="main-nav" aria-expanded="false" hidden>
+        <span class="burger__line"></span><span class="burger__line"></span><span class="burger__line"></span>
+      </button>
+      <nav class="nav" id="main-nav" aria-label="Главная навигация">
+        <ul class="nav__list">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="projects.html" aria-current="page">Проекты</a></li>
+          <li><a href="about.html">О бюро</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <div class="page-intro page-intro_portfolio container">
+      <h1>Портфолио</h1>
+      <p class="lead">Архитектура, интерьеры и городская среда. В портфолио собраны концепции для разных масштабов — от небольшого павильона до общественного пространства.</p>
+    </div>
+    <section class="section container" aria-label="Избранные работы">
+      <div class="mosaic">
+      <div class="mosaic__column"><figure class="figure figure_narrow">
+      <img src="assets/projects-grid-1.webp" alt="Панорамное окно над водой" loading="lazy" decoding="async">
+      <figcaption class="figure__caption"><span>Дом у воды</span><span class="figure__line" aria-hidden="true"></span><span>01/09</span></figcaption>
+    </figure><figure class="figure ">
+      <img src="assets/projects-grid-3.webp" alt="Белый фасад с глубокими тенями" loading="lazy" decoding="async">
+      <figcaption class="figure__caption"><span>Городской павильон</span><span class="figure__line" aria-hidden="true"></span><span>03/09</span></figcaption>
+    </figure></div>
+      <div class="mosaic__column mosaic__column_offset"><figure class="figure ">
+      <img src="assets/projects-grid-2.webp" alt="Светлый амфитеатр со ступенями" loading="lazy" decoding="async">
+      <figcaption class="figure__caption"><span>Амфитеатр «Обмен»</span><span class="figure__line" aria-hidden="true"></span><span>02/09</span></figcaption>
+    </figure><figure class="figure figure_narrow">
+      <img src="assets/projects-grid-4.webp" alt="Бетонная стена и узкий проём" loading="lazy" decoding="async">
+      <figcaption class="figure__caption"><span>Галерея «Просвет»</span><span class="figure__line" aria-hidden="true"></span><span>04/09</span></figcaption>
+    </figure></div>
+    </div>
+    </section>
+    <section class="section container catalog" id="catalog" aria-labelledby="catalog-title">
+      <h2 id="catalog-title">Все проекты</h2>
+      <nav aria-label="Категории проектов">
+      <ul class="tag-list">
+        <li><a href="#architecture">Архитектура</a></li>
+        <li><a href="#interiors">Интерьеры</a></li>
+        <li><a href="#urban">Городская среда</a></li>
+      </ul>
+      </nav>
+    <section class="catalog__category" id="architecture" aria-labelledby="architecture-title">
+      <div class="section__heading"><h2 id="architecture-title">Архитектура</h2></div>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-card__media"><img src="assets/collection-1.webp" alt="Светлый дом с остеклённой верандой и бассейном" loading="lazy" decoding="async"></div>
+          <div class="project-card__body">
+            <p class="eyebrow">Архитектура</p>
+            <h3>Дом у парка</h3>
+            <p>Жилой дом с остеклённой верандой и выходом в сад.</p>
+
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-card__media"><img src="assets/landing-grid-2.webp" alt="Геометричный фасад на фоне голубого неба" loading="lazy" decoding="async"></div>
+          <div class="project-card__body">
+            <p class="eyebrow">Архитектура</p>
+            <h3>Городской павильон</h3>
+            <p>Павильон для временных выставок и городских событий.</p>
+
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-card__media"><img src="assets/showcase-detail-2.webp" alt="Здание со скошенным фасадом" loading="lazy" decoding="async"></div>
+          <div class="project-card__body">
+            <p class="eyebrow">Архитектура</p>
+            <h3>Культурный центр «Грань»</h3>
+            <p>Выставочные залы и открытый двор под общей кровлей.</p>
+
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="catalog__category" id="interiors" aria-labelledby="interiors-title">
+      <div class="section__heading"><h2 id="interiors-title">Интерьеры</h2></div>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-card__media"><img src="assets/landing-grid-1.webp" alt="Изогнутые белые балконы светлого атриума" loading="lazy" decoding="async"></div>
+          <div class="project-card__body">
+            <p class="eyebrow">Интерьеры</p>
+            <h3>Галерея «Просвет»</h3>
+            <p>Гибкое пространство для выставок и открытых лекций.</p>
+
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-card__media"><img src="assets/showcase-more-1.webp" alt="Деревянные ярусы внутри общественного здания" loading="lazy" decoding="async"></div>
+          <div class="project-card__body">
+            <p class="eyebrow">Интерьеры</p>
+            <h3>Читальный зал «Полка»</h3>
+            <p>Читальный зал с общими столами и тихими нишами.</p>
+
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-card__media"><img src="assets/showcase-pair-2.webp" alt="Высокий зал с открытыми конструкциями и окнами" loading="lazy" decoding="async"></div>
+          <div class="project-card__body">
+            <p class="eyebrow">Интерьеры</p>
+            <h3>Мастерская «Линия»</h3>
+            <p>Открытая мастерская и переговорная для небольшой команды.</p>
+
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="catalog__category" id="urban" aria-labelledby="urban-title">
+      <div class="section__heading"><h2 id="urban-title">Городская среда</h2></div>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-card__media"><img src="assets/projects-grid-2.webp" alt="Полукруглые ступени перед светлым павильоном" loading="lazy" decoding="async"></div>
+          <div class="project-card__body">
+            <p class="eyebrow">Городская среда</p>
+            <h3>Амфитеатр «Обмен»</h3>
+            <p>Открытые ступени и площадка для соседских встреч.</p>
+
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-card__media"><img src="assets/showcase-pair-1.webp" alt="Открытый проход в тени металлического навеса" loading="lazy" decoding="async"></div>
+          <div class="project-card__body">
+            <p class="eyebrow">Городская среда</p>
+            <h3>Маршрут «Тень»</h3>
+            <p>Пешеходный маршрут с навесом и местами для отдыха.</p>
+
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-card__media"><img src="assets/collection-2.webp" alt="Озеленённый двор рядом с водой и низким зданием" loading="lazy" decoding="async"></div>
+          <div class="project-card__body">
+            <p class="eyebrow">Городская среда</p>
+            <h3>Внутренний двор</h3>
+            <p>Общий двор с деревьями, водой и прогулочными дорожками.</p>
+
+          </div>
+        </article>
+      </div>
+    </section>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container">
+      <section class="panel" id="feedback" aria-labelledby="feedback-title">
+        <h2 id="feedback-title">Свяжитесь с нами</h2>
+        <form class="form" action="contacts.html#feedback" method="post" data-demo="feedback">
+          <p class="form__hint">Учебная форма. Данные остаются в браузере. Поля со звёздочкой обязательны.</p>
+          <div class="form__field">
+            <label for="feedback-name">Имя <span class="form__required" aria-hidden="true">*</span></label>
+            <input id="feedback-name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="form__field">
+            <label for="feedback-email">Электронная почта <span class="form__required" aria-hidden="true">*</span></label>
+            <input id="feedback-email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="form__field">
+            <label for="feedback-subject">Тема <span class="form__required" aria-hidden="true">*</span></label>
+            <select id="feedback-subject" name="subject" required>
+              <option value="">Выберите тему</option>
+              <option value="architecture">Архитектура</option>
+              <option value="interior">Интерьеры</option>
+              <option value="urban">Городская среда</option>
+              <option value="other">Другое</option>
+            </select>
+          </div>
+          <div class="form__field"><label for="feedback-message">Сообщение <span class="form__required" aria-hidden="true">*</span></label><textarea id="feedback-message" name="message" rows="5" required></textarea></div>
+          <div class="form__check"><input type="checkbox" id="feedback-privacy" name="privacy" required><label for="feedback-privacy">Даю <a href="contacts.html#privacy">согласие на обработку данных</a> <span class="form__required" aria-hidden="true">*</span></label></div>
+          <div class="form__actions">
+            <button type="submit" formmethod="dialog" class="button"><span class="button__spinner" aria-hidden="true"></span><span data-button-text>Проверить заявку</span></button>
+            <p class="form__status" role="status" aria-atomic="true"></p>
+          </div>
+        </form>
+      </section>
+      <div class="footer__meta">
+        <a href="index.html">Архитектурное бюро «Контур»</a>
+        <a href="contacts.html">Контакты</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

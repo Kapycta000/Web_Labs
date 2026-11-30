@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#8b0000">
+  <title>Дальнобой FM — плейлист в дорогу</title>
+  <link rel="icon" href="assets/dalnoboi-fm.jpg" type="image/jpeg">
+  <link rel="stylesheet" href="style.css">
+  <script src="playlist.js" defer></script>
+</head>
+<body>
+  <main class="layout">
+    <div class="cover">
+      <h1>Музычка</h1>
+      <h2>На любой случай</h2>
+      <img class="cover__art" src="assets/dalnoboi-fm.jpg" alt="Грузовик на трассе и надпись «Дальнобой FM»">
+      <h3>Дальнобой FM 2026</h3>
+    </div>
+
+    <section class="playlist" aria-labelledby="playlist-title">
+      <h2 id="playlist-title">Мои любимые треки</h2>
+      <ol class="tracks">
+        <li class="track">
+          <a class="track__link" lang="en" id="track-queen" href="https://freemusicarchive.org/music/larry-w-jones/single/truck-driving-queen-larry-w-jones-06-19-2019-song-7540-remasteredmp3/" target="_blank" rel="noopener">Larry W Jones — Truck Driving Queen</a>
+          <audio controls preload="metadata" aria-labelledby="track-queen" src="assets/tracks/queen.mp3"></audio>
+        </li>
+        <li class="track">
+          <a class="track__link" lang="en" id="track-promenade" href="https://freemusicarchive.org/music/larry-w-jones/single/truck-drivers-promenade/" target="_blank" rel="noopener">Larry W Jones — Truck Drivers Promenade</a>
+          <audio controls preload="metadata" aria-labelledby="track-promenade" src="assets/tracks/promenade.mp3"></audio>
+        </li>
+        <li class="track">
+          <a class="track__link" lang="en" id="track-diner" href="https://freemusicarchive.org/music/larry-w-jones/single/freightliner-diner-larry-w-jones-06-19-2019-song-7541-remasteredmp3/" target="_blank" rel="noopener">Larry W Jones — Freightliner Diner</a>
+          <audio controls preload="metadata" aria-labelledby="track-diner" src="assets/tracks/diner.mp3"></audio>
+        </li>
+        <li class="track">
+          <a class="track__link" lang="en" id="track-road" href="https://freemusicarchive.org/music/larry-w-jones/single/driving-down-an-old-town-road-larry-w-jones-03-29-2019-song-7499mp3/" target="_blank" rel="noopener">Larry W Jones — Driving Down An Old Town Road</a>
+          <audio controls preload="metadata" aria-labelledby="track-road" src="assets/tracks/road.mp3"></audio>
+        </li>
+      </ol>
+    </section>
+
+    <p class="description"><a href="https://music.yandex.ru/users/ynx-praktikum/playlists/1002" target="_blank" rel="noopener">Плейлист</a> для беспечного занятия кодингом.</p>
+    <p class="description">Один раз послушал — семь раз покодил.</p>
+
+    <details class="online">
+      <summary>Ещё в Яндекс Музыке и источники</summary>
+      <ul class="online__links">
+        <li><a href="https://music.yandex.ru/album/18742859/track/93166417" target="_blank" rel="noopener">Макс Вертиго — Большегруз 40</a></li>
+        <li><a href="https://music.yandex.ru/album/18742849/track/93166396" target="_blank" rel="noopener">Макс Вертиго — Туда, где снега</a></li>
+        <li><a href="https://music.yandex.ru/album/22618123/track/104852614" target="_blank" rel="noopener">Эдуард Хуснутдинов — Дальнобой</a></li>
+        <li><a href="https://music.yandex.ru/album/1065949/track/32407149" target="_blank" rel="noopener">Татьяна Овсиенко — Дальнобойщик</a></li>
+        <li><a href="https://music.yandex.ru/album/11016/track/117125" target="_blank" rel="noopener">Бутырка — Запахло весной</a></li>
+        <li><a href="https://music.yandex.ru/album/11016/track/117115" target="_blank" rel="noopener">Бутырка — А для вас я никто</a></li>
+        <li><a href="https://music.yandex.ru/album/23674988/track/107745151" target="_blank" rel="noopener">Бутырка — Аттестат</a></li>
+      </ul>
+      <p>Четыре локальные записи Larry W Jones из Free Music Archive · <a href="https://creativecommons.org/licenses/by-nd/4.0/" target="_blank" rel="noopener">CC BY-ND 4.0</a></p>
+    </details>
+  </main>
+</body>
+</html>

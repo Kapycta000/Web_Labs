@@ -1,0 +1,16 @@
+*,
+button:active::after {
+  animation: change-bg 10s step-end infinite;
+}
+
+/* Кадры выводятся только на псевдоэлементе зажатой кнопки. */
+html,
+body,
+button {
+  animation-name: none;
+}
+
+/* Псевдоэлемент не должен перехватывать нажатие на кнопку. */
+button::after {
+  pointer-events: none;
+}
