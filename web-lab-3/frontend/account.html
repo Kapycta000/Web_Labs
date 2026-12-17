@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+
+  <meta charset="utf-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <meta name="description" content="Контур — архитектурное бюро. Архитектура, интерьеры и городская среда.">
+
+  <title>Личный кабинет · Контур</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+
+  <script src="script.js" defer></script>
+
+<link rel="stylesheet" href="backend.css"><script src="app.js" defer></script></head>
+
+<body>
+
+  <a class="skip-link" href="#main">К содержанию</a>
+
+  <header class="header">
+
+    <div class="header__inner container">
+
+      <a class="brand" href="index.html" aria-label="Контур — главная"><img src="assets/logo.webp" alt="" width="45" height="45"></a>
+
+      <button class="button button_burger burger" type="button" aria-label="Открыть меню" aria-controls="main-nav" aria-expanded="false" hidden>
+
+        <span class="burger__line"></span><span class="burger__line"></span><span class="burger__line"></span>
+
+      </button>
+
+      <nav class="nav" id="main-nav" aria-label="Главная навигация">
+
+        <ul class="nav__list">
+
+          <li><a href="index.html">Главная</a></li>
+
+          <li><a href="projects.html">Проекты</a></li>
+
+          <li><a href="about.html">О бюро</a></li>
+
+          <li><a href="contacts.html">Контакты</a></li>
+
+        <li><a href="account.html" aria-current="page">Кабинет</a></li><li><a href="cart.html">Корзина <span id="cart-count">0</span></a></li><li data-admin-link hidden><a href="admin.html">Админ</a></li></ul>
+
+      </nav>
+
+    </div>
+
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <section class="section container backend-page"><h1>Личный кабинет</h1>
+        <p id="account-status" role="status"></p><div id="account-content" hidden>
+        <div class="section__heading"><p id="account-email"></p><button class="button" id="logout" type="button">Выйти</button></div>
+        <div class="split backend-split"><section class="panel"><h2>Профиль</h2>
+        <form class="form" data-api-form="profile"><div class="form__field"><label for="profile-name">Имя</label><input id="profile-name" name="name" required minlength="2" maxlength="100"></div>
+        <div class="form__field"><label for="profile-email">Email</label><input id="profile-email" name="email" type="email" required></div>
+        <button class="button">Сохранить профиль</button><p class="form__status" role="status"></p></form></section>
+        <section class="panel"><h2>Смена пароля</h2><form class="form" data-api-form="password">
+        <div class="form__field"><label for="old-password">Старый пароль</label><input id="old-password" name="old_password" type="password" required></div>
+        <div class="form__field"><label for="new-password">Новый пароль</label><input id="new-password" name="password" type="password" minlength="8" required></div>
+        <div class="form__field"><label for="confirm-password">Повторите пароль</label><input id="confirm-password" name="confirm_password" type="password" minlength="8" required></div>
+        <button class="button">Изменить пароль</button><p class="form__status" role="status"></p></form></section></div>
+        <div class="split backend-split"><section class="panel"><h2>Мои обращения</h2><div id="my-feedback"></div></section><section class="panel"><h2>Заказы</h2><div id="my-orders"></div></section></div>
+        <div class="split backend-split"><section class="panel"><h2>Последние просмотры</h2><ul id="view-history"></ul><h2>История поиска</h2><ul id="search-history"></ul></section><section class="panel"><h2>Журнал действий</h2><div id="my-actions"></div></section></div></div></section></main>
+
+  <footer class="footer">
+
+    <div class="container">
+
+
+
+      <div class="footer__meta">
+
+        <a href="index.html">Архитектурное бюро «Контур»</a>
+
+        <a href="contacts.html">Контакты</a>
+
+      <a href="privacy.html" target="_blank" rel="noopener">Политика конфиденциальности</a></div>
+
+    </div>
+
+  </footer>
+
+</body>
+
+</html>

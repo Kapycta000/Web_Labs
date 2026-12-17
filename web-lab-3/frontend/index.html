@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Контур — архитектурное бюро. Архитектура, интерьеры и городская среда.">
+  <title>Главная · Контур</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+<link rel="stylesheet" href="backend.css"><script src="app.js" defer></script></head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="header header_overlay">
+    <div class="header__inner container">
+      <a class="brand" href="index.html" aria-label="Контур — главная"><img src="assets/logo.webp" alt="" width="45" height="45"></a>
+      <button class="button button_burger burger" type="button" aria-label="Открыть меню" aria-controls="main-nav" aria-expanded="false" hidden>
+        <span class="burger__line"></span><span class="burger__line"></span><span class="burger__line"></span>
+      </button>
+      <nav class="nav" id="main-nav" aria-label="Главная навигация">
+        <ul class="nav__list">
+          <li><a href="index.html" aria-current="page">Главная</a></li>
+          <li><a href="projects.html">Проекты</a></li>
+          <li><a href="about.html">О бюро</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+        <li><a href="account.html">Кабинет</a></li><li><a href="cart.html">Корзина <span id="cart-count">0</span></a></li><li data-admin-link hidden><a href="admin.html">Админ</a></li></ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <img src="assets/landing.webp" alt="Современный дом с панорамными окнами и отражением в воде" fetchpriority="high" decoding="async" id="slide-image">
+      <div class="hero__content container"><h1 id="slide-title">Архитектура</h1></div>
+    <div class="slider-controls"><button type="button" class="button" data-slide="-1" aria-label="Предыдущий слайд">←</button><span id="slide-count" aria-live="polite">1 / 3</span><button type="button" class="button" data-slide="1" aria-label="Следующий слайд">→</button></div></section>
+    <section class="section container split split_editorial introduction" aria-labelledby="intro-title">
+      <h2 id="intro-title">Контур проектирует здания, интерьеры и городские пространства.</h2>
+      <p>Начинаем с наблюдений за участком и будущими пользователями. На каждой стадии обсуждаем решения, которые влияют на сроки, стоимость и повседневную жизнь в новом пространстве.</p>
+    </section>
+    <section class="feature container" aria-label="Избранный проект">
+      <figure class="figure figure_feature">
+      <img src="assets/landing-feature.webp" alt="Белый дом с объёмами разной высоты на солнечном участке" loading="lazy" decoding="async">
+      <figcaption class="figure__caption"><span>Дом у парка</span><span class="figure__line" aria-hidden="true"></span><span>01/09</span></figcaption>
+    </figure>
+      <div class="feature__action"><a class="button " href="projects.html#architecture">Смотреть проект<span aria-hidden="true">↗</span></a></div>
+    </section>
+    <section class="section container" aria-labelledby="legacy-title">
+      <h2 id="legacy-title" class="section__title">Дизайн остаётся с городом.</h2>
+      <figure class="figure figure_wide">
+      <img src="assets/landing-wide.webp" alt="Вечерний вид здания за деревьями и стеклянными стенами" loading="lazy" decoding="async">
+      <figcaption class="figure__caption"><span>Городской павильон</span><span class="figure__line" aria-hidden="true"></span><span>02/09</span></figcaption>
+    </figure>
+    </section>
+    <section class="section container statement" aria-labelledby="statement-title">
+      <h2 id="statement-title">От первых эскизов<br>до пространства,<br>которым пользуются каждый день.</h2>
+    </section>
+    <section class="section container" aria-labelledby="featured-title">
+      <div class="section__heading"><h2 id="featured-title">Избранные проекты</h2><a class="button " href="projects.html">Все проекты<span aria-hidden="true">↗</span></a></div>
+      <div class="mosaic">
+      <div class="mosaic__column"><figure class="figure figure_narrow">
+      <img src="assets/landing-grid-1.webp" alt="Белые балконы в высоком атриуме" loading="lazy" decoding="async">
+      <figcaption class="figure__caption"><span>Галерея «Просвет»</span><span class="figure__line" aria-hidden="true"></span><span>03/09</span></figcaption>
+    </figure><figure class="figure ">
+      <img src="assets/landing-grid-3.webp" alt="Выступающие части современного фасада" loading="lazy" decoding="async">
+      <figcaption class="figure__caption"><span>Дом у парка</span><span class="figure__line" aria-hidden="true"></span><span>01/09</span></figcaption>
+    </figure></div>
+      <div class="mosaic__column mosaic__column_offset"><figure class="figure ">
+      <img src="assets/landing-grid-2.webp" alt="Чёткие линии фасада на фоне неба" loading="lazy" decoding="async">
+      <figcaption class="figure__caption"><span>Городской павильон</span><span class="figure__line" aria-hidden="true"></span><span>02/09</span></figcaption>
+    </figure><figure class="figure figure_narrow">
+      <img src="assets/landing-grid-4.webp" alt="Тёмный фасад с угловым проходом" loading="lazy" decoding="async">
+      <figcaption class="figure__caption"><span>Культурный центр «Грань»</span><span class="figure__line" aria-hidden="true"></span><span>04/09</span></figcaption>
+    </figure></div>
+    </div>
+    </section>
+    <section class="section container" aria-label="Обсудить проект">
+      <div class="photo-callout">
+        <img src="assets/landing-banner.webp" alt="Загородный дом с консольным бетонным объёмом" loading="lazy" decoding="async">
+        <div class="photo-callout__content"><p>Расскажите об участке, здании или пространстве, которое хотите изменить. Мы обсудим задачу и предложим первый шаг.</p><a class="button " href="contacts.html#feedback">Обсудить проект<span aria-hidden="true">↗</span></a></div>
+      </div>
+    </section>
+    <section class="section container history" aria-labelledby="archive-title">
+      <div class="section__heading history__heading"><div><h2 id="archive-title">Архив проектов</h2><p>Этапы работы бюро и направления по годам.</p></div><a class="button " href="projects.html">Смотреть проекты<span aria-hidden="true">↗</span></a></div>
+      <details class="history__row"><summary>2023<span aria-hidden="true">↓</span></summary><p>Концепция городского амфитеатра и прогулочного маршрута.</p></details>
+      <details class="history__row"><summary>2022<span aria-hidden="true">↓</span></summary><p>Проекты культурного центра и выставочной галереи.</p></details>
+      <details class="history__row"><summary>2021<span aria-hidden="true">↓</span></summary><p>Эскизный проект городского павильона.</p></details>
+      <details class="history__row"><summary>2020<span aria-hidden="true">↓</span></summary><p>Работа над читальным залом и мастерской.</p></details>
+      <details class="history__row"><summary>2019<span aria-hidden="true">↓</span></summary><p>Концепция жилого дома и благоустройства двора.</p></details>
+      <details class="history__row"><summary>2018<span aria-hidden="true">↓</span></summary><p>Открытие архитектурного бюро «Контур».</p></details>
+    </section>
+    <section class="section container collection" aria-labelledby="collection-title">
+      <div class="section__heading"><h2 id="collection-title">Коллекции</h2><a class="button " href="projects.html#catalog">Смотреть все<span aria-hidden="true">↗</span></a></div>
+      <div class="collection__track" id="collection-track">
+        <figure class="figure"><img src="assets/collection-1.webp" alt="Стеклянный фасад и вода перед домом" loading="lazy" decoding="async"><figcaption><a href="projects.html#architecture">Архитектура</a></figcaption></figure>
+        <figure class="figure"><img src="assets/collection-2.webp" alt="Проход между садом и светлым зданием" loading="lazy" decoding="async"><figcaption><a href="projects.html#urban">Городская среда</a></figcaption></figure>
+        <figure class="figure"><img src="assets/collection-3.webp" alt="Белые стены галереи у воды" loading="lazy" decoding="async"><figcaption><a href="projects.html#interiors">Интерьеры</a></figcaption></figure>
+      </div>
+      <div class="collection__controls" hidden>
+        <button type="button" class="button" data-scroll="-1" aria-controls="collection-track" aria-label="Предыдущая коллекция">←</button>
+        <button type="button" class="button" data-scroll="1" aria-controls="collection-track" aria-label="Следующая коллекция">→</button>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container">
+      <section class="panel" id="feedback" aria-labelledby="feedback-title">
+        <h2 id="feedback-title">Свяжитесь с нами</h2>
+        <form class="form" action="contacts.html#feedback" method="post" data-api-form="feedback">
+          <p class="form__hint">Войдите в личный кабинет, чтобы отправить обращение. Используйте учебные данные.</p>
+          <div class="form__field">
+            <label for="feedback-subject">Тема <span class="form__required" aria-hidden="true">*</span></label>
+            <select id="feedback-subject" name="subject" required>
+              <option value="">Выберите тему</option>
+              <option value="architecture">Архитектура</option>
+              <option value="interior">Интерьеры</option>
+              <option value="urban">Городская среда</option>
+              <option value="other">Другое</option>
+            </select>
+          </div>
+          <div class="form__field"><label for="feedback-message">Сообщение <span class="form__required" aria-hidden="true">*</span></label><textarea id="feedback-message" name="message" rows="5" required minlength="10" maxlength="3000"></textarea></div>
+          <div class="form__field"><label for="feedback-rating">Оценка (необязательно)</label><select id="feedback-rating" name="rating"><option value="">Не выбрана</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></div><div class="form__check"><input type="checkbox" id="feedback-privacy" name="consent" required><label for="feedback-privacy">Даю <a href="privacy.html" target="_blank" rel="noopener">согласие на обработку данных</a> <span class="form__required" aria-hidden="true">*</span></label></div>
+          <div class="form__actions">
+            <button type="submit" class="button"><span class="button__spinner" aria-hidden="true"></span><span data-button-text>Отправить обращение</span></button>
+            <p class="form__status" role="status" aria-atomic="true"></p>
+          </div>
+        </form>
+      </section>
+      <div class="footer__meta">
+        <a href="index.html">Архитектурное бюро «Контур»</a>
+        <a href="contacts.html">Контакты</a>
+      <a href="privacy.html" target="_blank" rel="noopener">Политика конфиденциальности</a></div>
+    </div>
+  </footer>
+</body>
+</html>
